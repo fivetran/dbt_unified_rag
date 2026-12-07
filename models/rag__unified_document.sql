@@ -5,7 +5,7 @@
             if target.type not in ('spark', 'databricks', 'duckdb') else ['update_date'],
         cluster_by = ['update_date'],
         unique_key='unique_id',
-        incremental_strategy = 'insert_overwrite' if target.type in ('bigquery', 'databricks', 'spark') else 'delete+insert',
+        incremental_strategy = 'insert_overwrite' if target.type in ('bigquery', 'databricks', 'spark', 'lakecompute') else 'delete+insert',
         file_format='delta'
     )
 }}

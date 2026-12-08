@@ -49,7 +49,7 @@ To use this dbt package, you must have the following:
     - [HubSpot](https://fivetran.com/docs/connectors/applications/hubspot) (specifically deals)
     - [Jira](https://fivetran.com/docs/connectors/applications/jira)
     - [Zendesk Support](https://fivetran.com/docs/connectors/applications/zendesk)
-- A **Snowflake**, **BigQuery**, **Databricks**, or **PostgreSQL** destination.
+- A **Snowflake**, **BigQuery**, **Databricks**, or **PostgreSQL** destination, or a Fivetran **Managed Data Lake Service (MDLS)** destination with [Lake Compute](https://docs.getdbt.com/docs/lake-compute) enabled (requires dbt v2).
     - Redshift destinations are not currently supported due to the stringent character limitations within string datatypes. If you would like Redshift destinations to be supported, please comment within our logged [Feature Request](https://github.com/fivetran/dbt_unified_rag/issues/3).
 
 ## How do I use the dbt package?
@@ -66,7 +66,7 @@ Include the following package_display_name package version in your `packages.yml
 ```yml
 packages:
   - package: fivetran/unified_rag
-    version: [">=0.4.0", "<0.5.0"]
+    version: [">=0.5.0", "<0.6.0"]
 ```
 
 ### Define database and schema variables
